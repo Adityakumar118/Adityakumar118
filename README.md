@@ -18,37 +18,60 @@ I am a Computer Science graduate passionate about building scalable and maintain
 
 ## 🛠️ Tech Stack & Tools
 
-### Languages
+### Programming Languages
+
 - Python
 - SQL
 - JavaScript
 
-### Frameworks
-- Django
+### Backend Development
 
-### Web Technologies
+- Django
+- REST APIs
+- Django Authentication System
+- Django Template Engine
+
+### Frontend Technologies
+
 - HTML5
 - CSS3
 - JavaScript
 
-### Data Analytics
+### Data Analytics & Visualization
+
 - Pandas
 - NumPy
 - Power BI
 - Microsoft Excel
+- Data Cleaning & Data Analysis
 
-### Tools & Platforms
+### Database Management
+
+- SQL
+- MySQL
+
+### Development Tools
+
 - Git
 - GitHub
-- VS Code
+- Visual Studio Code
 - Jupyter Notebook
+- Postman
 
-### Core Concepts
-- Object-Oriented Programming
-- DBMS
-- Data Structures & Algorithms
-- Software Development Life Cycle
-- REST APIs
+### Software Engineering Concepts
+
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms (DSA)
+- Database Management Systems (DBMS)
+- Software Development Life Cycle (SDLC)
+- Problem Solving
+- RESTful API Development
+
+### Version Control & Collaboration
+
+- Git
+- GitHub
+- Agile Development Practices
 
 ---
 
