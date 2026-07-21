@@ -171,43 +171,6 @@ Power BI | SQL | Microsoft Excel
 
 
 ---
-## 🚀 Popular Repositories
-
-<p align="center">
-
-<a href="LINK">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=USERNAME&repo=Netflix-Clone"/>
-</a>
-
-<a href="LINK">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=USERNAME&repo=Sales-Data-Analysis"/>
-</a>
-
-</p>
-
-
-<p align="center">
-
-<a href="LINK">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=USERNAME&repo=Goal-Mate"/>
-</a>
-
-<a href="LINK">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=USERNAME&repo=Spotify-Clone"/>
-</a>
-
-</p>
-
----
-## 📊 GitHub Statistics
-
-![](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=USERNAME)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact)
-
----
 ## 🎓 Education
 
 ### Bachelor of Technology (B.Tech)
