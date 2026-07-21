@@ -18,9 +18,9 @@ I am a Computer Science graduate passionate about building scalable and maintain
 
 ## 🛠️ Tech Stack & Tools
 
-### Programming Languages 
+### Programming Languages
 
--Python,SQL,JavaScript
+- Python,SQL,Javascript
 
 ### Backend Development
 
