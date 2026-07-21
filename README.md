@@ -199,7 +199,15 @@ Power BI | SQL | Microsoft Excel
 </p>
 
 ---
+## 📊 GitHub Statistics
 
+![](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true)
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=USERNAME)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact)
+
+---
 ## 🎓 Education
 
 ### Bachelor of Technology (B.Tech)
