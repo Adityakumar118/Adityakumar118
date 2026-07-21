@@ -18,20 +18,16 @@ I am a Computer Science graduate passionate about building scalable and maintain
 
 ## 🛠️ Tech Stack & Tools
 
-### Programming Languages: Python,SQL,JavaScript
+### Programming Languages 
+-Python,SQL,JavaScript
 
 ### Backend Development
 
-- Django
-- REST APIs
-- Django Authentication System
-- Django Template Engine
+- Django, Django Authentication System, Django Template Engine
 
 ### Frontend Technologies
 
-- HTML5
-- CSS3
-- JavaScript
+- HTML5,CSS3,JavaScript
 
 ### Data Analytics & Visualization
 
