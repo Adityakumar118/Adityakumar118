@@ -1,107 +1,197 @@
 # 👋 Hi, I'm Aditya Kumar
 
-I am a Python Developer passionate about building scalable web applications and solving real-world problems using Python, Django, SQL, and Data Analytics tools. I enjoy writing clean, maintainable code and continuously learning modern software development practices.
+### Python Developer | Django Developer | Data Analytics Enthusiast
+
+I am a Computer Science graduate passionate about building scalable and maintainable web applications using Python and Django. I enjoy solving real-world problems through software development and data-driven solutions while continuously improving my technical expertise.
+
+---
+
+## 🚀 About Me
+
+- Python & Django Developer
+- Passionate about Backend Development
+- Strong foundation in OOP, DBMS, DSA and SDLC
+- Enthusiastic about Data Analytics and Business Intelligence
+- Always exploring modern software development practices
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 
-- **Programming Languages:** Python, SQL
-- **Frameworks:** Django
-- **Web Technologies:** HTML5, CSS3, JavaScript
-- **Data Analytics:** Pandas, NumPy, Power BI, Microsoft Excel
-- **Databases:** SQL
-- **Tools & Platforms:** Git, GitHub, VS Code, Jupyter Notebook
-- **Core Concepts:** OOP, DBMS, DSA, SDLC, REST APIs
-
----
-
-## 🚀 Key Projects
-
-### 🎬 Netflix Clone using Django | [View Repository](YOUR_GITHUB_LINK)
-
-A Netflix-inspired web application built using Django that allows users to browse movies and TV shows with secure authentication and dynamic content rendering.
-
-#### Features
-- User Registration, Login & Logout Authentication
-- Dynamic Movie and TV Show Listings
-- Responsive and User-Friendly Interface
-- Built using Django Templates
-
-#### Tech Stack
+### Languages
 - Python
-- Django
-- HTML
-- CSS
+- SQL
 - JavaScript
 
+### Frameworks
+- Django
+
+### Web Technologies
+- HTML5
+- CSS3
+- JavaScript
+
+### Data Analytics
+- Pandas
+- NumPy
+- Power BI
+- Microsoft Excel
+
+### Tools & Platforms
+- Git
+- GitHub
+- VS Code
+- Jupyter Notebook
+
+### Core Concepts
+- Object-Oriented Programming
+- DBMS
+- Data Structures & Algorithms
+- Software Development Life Cycle
+- REST APIs
+
 ---
 
-### 📊 Sales Data Analysis | [View Repository](YOUR_GITHUB_LINK)
+## 🚀 Featured Projects
 
-A Power BI dashboard project focused on analyzing sales performance and business KPIs.
+
+### 🎬 Netflix Clone Using Django
+
+> Netflix-inspired web application built using Django.
 
 #### Features
-- Revenue and Profit Analysis
-- Product Performance Tracking
-- Regional Sales Insights
-- Interactive Power BI Dashboard
+
+- Secure User Authentication
+- Dynamic Movie & TV Show Listings
+- Responsive User Interface
+- Django Template-based Architecture
 
 #### Tech Stack
-- Power BI
-- SQL
-- Microsoft Excel
+
+```
+Python | Django | HTML | CSS | JavaScript
+```
+
+#### Repository
+
+```md
+[View Project](YOUR_GITHUB_LINK)
+```
+
+
+---
+
+
+### 📊 Sales Data Analysis Dashboard
+
+> Interactive Power BI dashboard for business insights and KPI tracking.
+
+#### Features
+
+- Revenue Analysis
+- Profit Margin Analysis
+- Product Performance Tracking
+- Regional Sales Insights
+
+#### Tech Stack
+
+```
+Power BI | SQL | Microsoft Excel
+```
+
+#### Repository
+
+```md
+[View Project](YOUR_GITHUB_LINK)
+```
+
 
 ---
 
 ## 💼 Experience
 
+
 ### Forage Virtual Experience Programs
 
-- Accenture North America – Data Analytics & Visualization
-- Deloitte Australia – Data Analytics Job Simulation
+#### Accenture North America
 
-Gained hands-on experience in:
-- Data Analytics
-- Business Intelligence
-- Problem Solving
-- Professional Communication
+- Data Analytics & Visualization Job Simulation
+- Developed practical understanding of business analytics and data visualization techniques.
 
----
+#### Deloitte Australia
 
-## 🎓 Education
+- Data Analytics Job Simulation
+- Worked on real-world consulting and analytical problem-solving scenarios.
 
-**Bachelor of Technology (B.Tech)**  
-Computer Science & Engineering  
-Bengal College of Engineering and Technology  
-CGPA: **8.16**
 
 ---
 
 ## 🏆 Certifications
 
-- Python (Basics) – HackerRank
-- SQL (Basics) – HackerRank
-- Accenture North America Data Analytics & Visualization – Forage
-- Deloitte Australia Data Analytics – Forage
+| Certification | Link |
+|---------------|------|
+| Python (Basics) - HackerRank | [View Certificate](YOUR_LINK) |
+| SQL (Basics) - HackerRank | [View Certificate](YOUR_LINK) |
+| Accenture North America Data Analytics & Visualization | [View Certificate](YOUR_LINK) |
+| Deloitte Australia Data Analytics | [View Certificate](YOUR_LINK) |
 
 ---
 
 ## 🌱 Currently Learning
 
-- Advanced Django
-- REST APIs
-- Backend Development
+- Django REST Framework
+- Advanced Python
+- Backend System Design
+- REST API Development
 - Data Analytics & Visualization
+
+
+---
+
+## 📊 GitHub Statistics (Optional)
+
+```md
+![GitHub Stats](YOUR_GITHUB_STATS_LINK)
+
+![GitHub Streak](YOUR_STREAK_STATS_LINK)
+
+![Top Languages](YOUR_TOP_LANGUAGE_LINK)
+```
+
+---
+
+## 🎓 Education
+
+### Bachelor of Technology (B.Tech)
+> Computer Science & Engineering
+
+- Bengal College of Engineering and Technology
+- CGPA : **8.16 / 10**
 
 ---
 
 ## 📫 Connect With Me
 
-- Email: adityakumar111203@gmail.com
-- LinkedIn: [YOUR_LINKEDIN_URL](https://www.linkedin.com/in/aditya-kumar-10577336a/)
-- GitHub: [YOUR_GITHUB_URL](https://github.com/Adityakumar118)
+#### Email
+```
+adityakumar111203@gmail.com
+```
+
+#### LinkedIn
+
+```md
+[LinkedIn](YOUR_LINKEDIN_LINK)
+```
+
+#### GitHub
+
+```md
+[GitHub](YOUR_GITHUB_PROFILE)
+```
 
 ---
+
+> ### "Building scalable solutions through clean code and continuous learning."
+
 
 > *"Turning ideas into scalable and impactful software solutions."*
