@@ -20,7 +20,7 @@ I am a Computer Science graduate passionate about building scalable and maintain
 
 ### Programming Languages
 
-- Python,SQL,Javascript
+- Python, SQL, Javascript
 
 ### Backend Development
 
@@ -28,43 +28,24 @@ I am a Computer Science graduate passionate about building scalable and maintain
 
 ### Frontend Technologies
 
-- HTML5,CSS3,JavaScript
+- HTML5, CSS3, JavaScript
 
 ### Data Analytics & Visualization
 
-- Pandas
-- NumPy
-- Power BI
-- Microsoft Excel
-- Data Cleaning & Data Analysis
+- Pandas, NumPy, Power BI, Microsoft Excel, Data Cleaning & Data Analysis
 
 ### Database Management
 
-- SQL
-- MySQL
+- SQL, MySQL
 
 ### Development Tools
 
-- Git
-- GitHub
-- Visual Studio Code
-- Jupyter Notebook
-- Postman
+- Git, GitHub, Visual Studio Code, Jupyter Notebook
 
 ### Software Engineering Concepts
 
-- Object-Oriented Programming (OOP)
-- Data Structures & Algorithms (DSA)
-- Database Management Systems (DBMS)
-- Software Development Life Cycle (SDLC)
-- Problem Solving
-- RESTful API Development
+- Object-Oriented Programming (OOP), Data Structures & Algorithms (DSA), Database Management Systems (DBMS),Software Development Life Cycle (SDLC)
 
-### Version Control & Collaboration
-
-- Git
-- GitHub
-- Agile Development Practices
 
 ---
 
