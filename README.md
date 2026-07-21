@@ -171,17 +171,6 @@ Power BI | SQL | Microsoft Excel
 
 ---
 
-## 📊 GitHub Statistics (Optional)
-
-```md
-![GitHub Stats](YOUR_GITHUB_STATS_LINK)
-
-![GitHub Streak](YOUR_STREAK_STATS_LINK)
-
-![Top Languages](YOUR_TOP_LANGUAGE_LINK)
-```
-
----
 
 ## 🎓 Education
 
