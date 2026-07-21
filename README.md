@@ -2,8 +2,7 @@
 
 ### Python Developer | Django Developer | Data Analytics Enthusiast
 
-I am a Computer Science graduate passionate about building scalable and maintainable web applications using Python and Django. I enjoy solving real-world problems through software development and data-driven solutions while continuously improving my technical expertise.
-
+I am a Computer Science graduate passionate about Building scalable web applications and data-driven solutions with Python, Django, and modern development practices. Passionate about clean code, problem-solving, and continuous learning in software engineering.
 ---
 
 ## 🚀 About Me
@@ -19,33 +18,61 @@ I am a Computer Science graduate passionate about building scalable and maintain
 ## 🛠️ Tech Stack & Tools
 
 ### Programming Languages
-
-- Python, SQL, Javascript
+- Python
+- SQL
+- JavaScript
 
 ### Backend Development
+- Django (MVT Architecture)
+- RESTful APIs
+- Authentication & Authorization
+- CRUD Application Development
+- Django Template Engine
 
-- Django, Django Authentication System, Django Template Engine
-
-### Frontend Technologies
-
-- HTML5, CSS3, JavaScript
+### Frontend Development
+- HTML5
+- CSS3
+- JavaScript
+- Responsive Web Design
 
 ### Data Analytics & Visualization
-
-- Pandas, NumPy, Power BI, Microsoft Excel, Data Cleaning & Data Analysis
+- Pandas
+- NumPy
+- Power BI
+- Microsoft Excel
+- Data Cleaning & Transformation
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- KPI Dashboard Development
 
 ### Database Management
-
-- SQL, MySQL
+- MySQL
+- SQL Queries
+- Database Design & Management
 
 ### Development Tools
+- Git
+- GitHub
+- Visual Studio Code
+- Jupyter Notebook
+- Postman
+- Power BI Desktop
 
-- Git, GitHub, Visual Studio Code, Jupyter Notebook
+### Software Engineering
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms (DSA)
+- Database Management Systems (DBMS)
+- Software Development Life Cycle (SDLC)
+- RESTful API Development
+- Problem Solving
+- Debugging & Testing
+- Clean & Maintainable Code Practices
 
-### Software Engineering Concepts
-
-- Object-Oriented Programming (OOP), Data Structures & Algorithms (DSA), Database Management Systems (DBMS),Software Development Life Cycle (SDLC)
-
+### Version Control & Collaboration
+- Git
+- GitHub
+- Agile Development Practices
+- Collaborative Development Workflow
 
 ---
 
@@ -156,6 +183,14 @@ Power BI | SQL | Microsoft Excel
 
 ---
 
+## 🏆 Achievements
+
+- Completed multiple Forage Virtual Experience Programs.
+- Earned HackerRank certifications in Python and SQL.
+- Built full-stack and data analytics projects using Python and Django.
+- Continuously improving problem-solving and software development skills.
+---
+
 ## 📫 Connect With Me
 
 #### Email
@@ -178,6 +213,3 @@ adityakumar111203@gmail.com
 ---
 
 > ### "Building scalable solutions through clean code and continuous learning."
-
-
-> *"Turning ideas into scalable and impactful software solutions."*
