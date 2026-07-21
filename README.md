@@ -2,7 +2,7 @@
 
 ### Python Developer | Django Developer | Data Analytics Enthusiast
 
-I am a Computer Science graduate passionate about Building scalable web applications and data-driven solutions with Python, Django, and modern development practices. Passionate about clean code, problem-solving, and continuous learning in software engineering.
+Building scalable web applications and data-driven solutions with Python, Django, and modern development practices. Passionate about clean code, problem-solving, and continuous learning in software engineering.
 ---
 
 ## 🚀 About Me
